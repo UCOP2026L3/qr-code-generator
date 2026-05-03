@@ -1,0 +1,6 @@
+streamlit
+qrcode[pil]
+pillow
+pypdf
+reportlab
+pandas

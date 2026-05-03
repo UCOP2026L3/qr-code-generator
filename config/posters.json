@@ -1,0 +1,39 @@
+{
+  "template_pdf": "assets/BioTe QR Code.pdf",
+  "qr_max_chars": 3000,
+  "posters": [
+    {
+      "name": "Beauty of Sri Lanka",
+      "page_index": 0,
+      "qr": {
+        "default": {
+          "anchor": "bottom-right",
+          "size": 144,
+          "margin": 36
+        }
+      }
+    },
+    {
+      "name": "Goddess Lakshmi",
+      "page_index": 1,
+      "qr": {
+        "default": {
+          "anchor": "bottom-right",
+          "size": 144,
+          "margin": 36
+        }
+      }
+    },
+    {
+      "name": "Lord Ganesha",
+      "page_index": 2,
+      "qr": {
+        "default": {
+          "anchor": "bottom-right",
+          "size": 144,
+          "margin": 36
+        }
+      }
+    }
+  ]
+}
